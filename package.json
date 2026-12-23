@@ -55,7 +55,7 @@
     "mocha": "7.1.1",
     "mocha-parallel-tests": "2.3.0",
     "mocha-sinon": "2.1.0",
-    "npm-check-updates": "4.1.0",
+    "npm-check-updates": "23.1.0",
     "nyc": "15.0.0",
     "prettier": "2.0.2",
     "rxjs-tslint": "0.1.7",
